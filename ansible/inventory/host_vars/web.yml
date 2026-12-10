@@ -31,7 +31,7 @@ letsencrypt_domains:
 linux_status_enable_power_management: false
 
 my_workspace_projects:
-  - url: 'ssh://git@bitbucket.org/egor-tensin/server-tensin-web.git'
+  - url: 'ssh://git@ssh.bitbucket.org/egor-tensin/server-tensin-web.git'
     name: server
 # Those are needed to run the web server check.py script:
 my_workspace_dependencies:

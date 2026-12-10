@@ -15,7 +15,7 @@ cloud_disk_dependent_services:
   - docker
 
 my_workspace_projects:
-  - url: 'ssh://git@altssh.bitbucket.org:443/egor-tensin/server-tensin-vpn-ru.git'
+  - url: 'ssh://git@ssh.bitbucket.org/egor-tensin/server-tensin-vpn-ru.git'
     name: server
 
 wireguard_private_key: '{{ vpn_ru.wg.private_key }}'
