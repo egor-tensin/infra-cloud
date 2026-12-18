@@ -2,20 +2,20 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/yandex-cloud/yandex" {
-  version = "0.263.0"
+  version = "0.267.0"
   hashes = [
-    "h1:HAGBtp80NTcWWYEaCs1Tu4yc/BVl9C1F5gZQ+cyl1CI=",
-    "zh:0ffc5886b2bec2ee1a99e74b8967fbd41a2719fca483dd256005c2c7328e8616",
-    "zh:32ce8f41f825a3ff518db7e58695f6b544fac561fc85ca7e520995b2f5beeafb",
-    "zh:3778f6d7e0216210939d17f560e141bf2b13018dca063dc930551d7fb9ef881a",
-    "zh:379d49629e78abc87c3d231f249d38c2d6594aab48a3734a8d93b05fa36d445f",
-    "zh:3bec8aa0ee3b70ec073a90a5b26c114635fd68be3e15f00b41ed86db9b0a0c21",
-    "zh:5264737c9fcb5bfac33dc5bbed357dd16e17d8e66e3fb9b4a5d6842e888fef87",
-    "zh:72959e27fbd9b6683c029b75e23f4aa63a33da9934767fbb87a3658fab90ef7d",
-    "zh:7ecf96e1cce44665bcc6aa74a094f8bfda2cb71ecd7f00c86d7d51cc8fb18b9e",
-    "zh:af30fa6649b2c03954290928ad5cd6c3bd3641b9a8dd7dd9aae27285589f72d7",
-    "zh:d89e90f9f928d9659450042e2f2d3cc40635da4e8947d38cac248bfb25bbc6b9",
-    "zh:e0c708a8d1f45d733362693edb29acba03059c79ff5ac112bace4bbd8da8cd31",
-    "zh:fdcb00f0a9e8d51e09cc301a8acd621fbe7b5f875a8d7c9a88993937b0c59b88",
+    "h1:XjEKAWzmxG00JZFyuE3qJ/LHxhGAQhi3y6UHsqzBHfg=",
+    "zh:5aca126d1ab6aa7d8380b070deeed3d73898754cfae6f7a6ac3a6afe7eb049e9",
+    "zh:776bad721c280a1ba957d94edd3ddf718781f025f4e12c8f3cbbbe003f942931",
+    "zh:7c1643276029d8e71b41c778cc018d99aa07584002c86dfbfd92280b362496e6",
+    "zh:8289e047c0d24291ad039e5738392ec1da2f7001ca0e80c402823585beb972db",
+    "zh:952e4124aa5cc99b2016d21fd6cb03dea5eab43e4a6cfcb62b3aec36a8edf380",
+    "zh:a3c7dc311ba1da7c3f2a214d0eaafcdea470c3f085624820d981ace9af324939",
+    "zh:c749030e66192a34e381f38d0de56eff6e61d9a8111817c2e4fc9121709cd100",
+    "zh:c9236b42aa6460f3650b921843a5480e59aad3c9f84e71114b5d472e0f0faa6e",
+    "zh:cd3383cb6f8c24f0009c076e65fd1bc81fd8327dfc7a3a5c8fd509cc76ca28e7",
+    "zh:ddedb4d7ea46fb4ef0382f94d05d3e2026006c8c56dcec323594992cba99aaf4",
+    "zh:e0b67637afbaaa249683c6760f8a94fa77106657b4732c58847a8a166bee4ca6",
+    "zh:f73e23a60bdee7dc1d65dec0622605419990605edd53dc32b40c2a0ebae69b05",
   ]
 }
