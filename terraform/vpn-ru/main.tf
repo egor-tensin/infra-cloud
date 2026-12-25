@@ -1,5 +1,5 @@
 module "server" {
-  source = "github.com/egor-tensin/infra-terraform//yandex/server?ref=v4.0.0"
+  source = "github.com/egor-tensin/infra-terraform//yandex/server?ref=v4.0.1"
 
   zone = data.terraform_remote_state.meta.outputs.zone_rus
   name = "vpn-ru-server"
